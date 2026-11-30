@@ -247,7 +247,7 @@ function construirPromptCampoLibro(campo, { Titulo, Autor, Saga, Volumen }) {
             return `
 				Eres un editor literario. 
 				Escribe una sinopsis clara y atractiva en español (de 3 a 5 oraciones, sin spoilers) para el siguiente libro. Devuelve ÚNICAMENTE el texto de la sinopsis, sin títulos ni comillas envolventes.
-
+				Facilitar la respuesta con el JSON en el campo denominado "sinopsis"
 				${baseLibro}
 				`.trim();
 
@@ -255,7 +255,7 @@ function construirPromptCampoLibro(campo, { Titulo, Autor, Saga, Volumen }) {
             return `
 				Eres un analista literario. 
 				Redacta un resumen conciso y estructurado en español (ideas clave, tono y planteamiento general, sin spoilers finales) para el siguiente libro. Devuelve ÚNICAMENTE el texto del resumen, sin introducciones ni markdown innecesario.
-
+				Facilitar la respuesta con el JSON en el campo denominado "resumen"
 				${baseLibro}
 				`.trim();
 
@@ -263,7 +263,7 @@ function construirPromptCampoLibro(campo, { Titulo, Autor, Saga, Volumen }) {
             return `
 				Eres un catalogador bibliográfico. 
 				Indica el género literario principal (o como máximo dos separados por coma, ej. "Fantasía épica" o "Ciencia ficción, Thriller") para el siguiente libro. Devuelve ÚNICAMENTE el género en texto plano.
-
+				Facilitar la respuesta con el JSON en el campo denominado "genero"
 				${baseLibro}
 				`.trim();
 
@@ -271,7 +271,7 @@ function construirPromptCampoLibro(campo, { Titulo, Autor, Saga, Volumen }) {
             return `
 				Eres un crítico literario. 
 				Estima una calificación numérica del 1 al 5 (con un decimal como máximo, por ejemplo 4.3) según la recepción crítica y de lectores habitual para el siguiente libro. Devuelve ÚNICAMENTE el número (ej. 4.2).
-
+				Facilitar la respuesta con el JSON en el campo denominado "calificacion"
 				${baseLibro}
 				`.trim();
 
