@@ -23,6 +23,14 @@
 		--estado-ok-bg: #7C3AED1a;
 		--estado-no-bg: #DC26261a;
 		--estado-disp-bg: #16A34A1a;
+		--ia-bg: #fefce8;                      /* amarillo pálido / crema limpio */
+		--ia-border: #fde047;
+		--ia-accent: #ca8a04;
+		--ia-text: #1e293b;
+		--ia-muted: #475569;
+		--ia-btn-bg: #ca8a04;
+		--ia-btn-hover: #a16207;
+		--ia-btn-text: #ffffff;
 	}
 }
 
@@ -43,6 +51,14 @@
 		--estado-ok-bg: #7C3AED32;
 		--estado-no-bg: #DC262632;
 		--estado-disp-bg: #16A34A32;
+		--ia-bg: rgba(245, 158, 11, 0.11);      /* amarillo/ámbar pálido translúcido */
+		--ia-border: rgba(251, 191, 36, 0.45);
+		--ia-accent: #fbbf24;
+		--ia-text: #eef0f4;
+		--ia-muted: #cbd5e1;
+		--ia-btn-bg: #d97706;
+		--ia-btn-hover: #b45309;
+		--ia-btn-text: #ffffff;
     }
 }
 
@@ -1319,10 +1335,14 @@ select:disabled {
     font-size: 0.78rem;
     padding: 2px 8px;
     border-radius: 6px;
-    border: 1px solid var(--panel-light);
     background: transparent;
     color: var(--text);
     cursor: pointer;
+}
+
+.btn-ia-field:hover {
+    opacity: 0.7;
+	transform: scale(1.12);
 }
 
 .btn-ia-field:disabled {
@@ -1334,9 +1354,11 @@ select:disabled {
     margin: 6px 0 8px 0;
     padding: 10px 12px;
     border-radius: 8px;
-    border-left: 3px solid var(--accent, #3b82f6);
-    background: var(--panel-light);
+	border: 1px solid var(--ia-border);
+    border-left: 3px solid var(--ia-accent);
+    background: var(--ia-bg);
     font-size: 0.75rem;
+	color: var(--ia-text);
 }
 
 .ia-proposal-content {
@@ -1355,10 +1377,35 @@ select:disabled {
     justify-content: flex-end;
 }
 
-.btn-ia-autocompletar, .btn-ia-descartar {
+.btn-ia-autocompletar {
 	size: 0.75px;
-	padding: 4px 10px;
-	font-size:0.75rem;
+	background: var(--ia-btn-bg);
+    color: var(--ia-btn-text);
+    border: none;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-ia-autocompletar:hover {
+	background: var(--ia-btn-hover);
+}
+.btn-ia-descartar {
+	size: 0.75px;
+    background: transparent;
+    color: var(--ia-muted);
+    border: 1px solid currentColor;
+    opacity: 0.8;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.btn-ia-descartar:hover {
+    opacity: 1;
 }
 
 /* =========================================================
