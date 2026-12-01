@@ -31,6 +31,9 @@
 		--ia-btn-bg: #ca8a04;
 		--ia-btn-hover: #a16207;
 		--ia-btn-text: #ffffff;
+		--leido-border: #16a34a;
+		--leido-bg: rgba(22, 163, 74, 0.06);
+		--leido-bg-hover: rgba(22, 163, 74, 0.10);
 	}
 }
 
@@ -59,6 +62,9 @@
 		--ia-btn-bg: #d97706;
 		--ia-btn-hover: #b45309;
 		--ia-btn-text: #ffffff;
+		--leido-border: #4ade80;
+		--leido-bg: rgba(74, 222, 128, 0.06);
+		--leido-bg-hover: rgba(74, 222, 128, 0.11);		
     }
 }
 
@@ -700,9 +706,20 @@ main {
 	background: var(--estado-disp-bg);
 }
 
-.libro-leido {
+.libro-leido---OLD {
 	border-left: 5px solid #16A34A;
 	background: #f5f5f5;
+}
+
+.libro-leido {
+  border-left: 4px solid var(--leido-border);
+  border-radius: 12px; /* Ajusta al radio de tu .card */
+  background-color: var(--leido-bg);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.libro-leido:hover {
+  background-color: var(--leido-bg-hover);
 }
 
 /* =========================================================
