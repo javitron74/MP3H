@@ -279,6 +279,7 @@ function construirPromptCampoLibro(campo, { Titulo, Autor, Saga, Volumen }) {
             return "";
     }
 }
+
 function extraerCampoDeJSON(texto, campo) {
     // 1. Intentar parsear directamente si el texto empieza por {
     try {
